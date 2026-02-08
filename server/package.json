@@ -1,0 +1,11 @@
+{
+  "name": "melodex-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx tsx watch index.ts"
+  },
+  "dependencies": {
+    "hono": "^4.0.0"
+  }
+}
